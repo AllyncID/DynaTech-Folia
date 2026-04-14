@@ -1,4 +1,4 @@
-# DynaTech — Fork by Allync
+# DynaTech - Fork by Allync
 
 Fork of the original DynaTech addon with Folia (Paper 1.21.11) compatibility fixes and performance improvements.
 
